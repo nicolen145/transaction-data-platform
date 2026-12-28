@@ -3,8 +3,9 @@
 An end-to-end Data Engineering project that ingests synthetic credit-card
 transaction data from batch files and a Kafka stream, cleans and models it
 with dbt, orchestrates the pipeline with Airflow, and serves a star schema
-for BI analytics in Metabase. Built to practice the core skills of a Data
-Engineer: ingestion, data modeling, data quality, orchestration, and testing.
+for BI analytics in Metabase, an async FastAPI, and an XGBoost decline-risk
+model. Built to practice the core skills of a Data Engineer: ingestion,
+data modeling, data quality, orchestration, and testing.
 
 > All data in this project is synthetic and generated for learning purposes.
 
@@ -29,6 +30,8 @@ Kafka topic ──► consumer ─────┘        │
                                        │
                                        ▼
                                  Metabase dashboard
+                                 FastAPI (/revenue/daily, /customers/{id}/summary)
+                                 XGBoost decline-risk model (POST /score)
 
 Airflow DAG `transaction_pipeline` (daily):
 load_bronze ──► consume_stream ──► dbt_build
@@ -39,7 +42,7 @@ load_bronze ──► consume_stream ──► dbt_build
 ![Transactions Overview dashboard](docs/dashboard.png)
 
 Revenue by customer segment and merchant category, daily revenue trend,
-and decline rate - all querying the gold layer.
+and decline rate — all querying the gold layer.
 
 ## Key design decisions
 
@@ -78,6 +81,8 @@ and decline rate - all querying the gold layer.
 - Redpanda (Kafka-compatible streaming)
 - Apache Airflow (standalone, custom Docker image with dbt)
 - Metabase (BI dashboard)
+- FastAPI + uvicorn (async REST API)
+- XGBoost + scikit-learn + pandas (decline-risk model)
 - Docker Compose
 
 ## How to run
@@ -131,13 +136,26 @@ Revenue by customer segment, from the gold layer (batch data):
 | gold     |          106 |    50,925.62 |
 | platinum |           62 |    30,311.58 |
 
-After streaming ingestion the fact table holds 350 transactions
-(300 batch + 50 streamed), with a 22% decline rate on the synthetic data.
+After streaming ingestion the fact table holds 850 transactions
+(300 batch + 550 streamed).
+
+## Decline-risk model
+
+A dbt feature table (`gold.transaction_features`) feeds an XGBoost
+classifier that predicts transaction decline, served by the API at
+`POST /score`. The synthetic stream generator plants a realistic signal:
+decline probability rises with transaction amount. Training on the
+streamed data only (the older batch data has random declines and dilutes
+the signal) gives PR-AUC 0.425 against a 0.246 base rate on a held-out
+test set. `customer_decline_rate` is deliberately excluded from the
+features because it is computed over all transactions including the one
+being predicted, which would leak the label.
 
 ## Roadmap
 
-- [x] Stage 1 - Batch ingestion, medallion layers, star schema, data tests
-- [x] Stage 2 - Streaming ingestion (Kafka/Redpanda), Airflow orchestration
-- [x] Stage 3a - BI dashboard (Metabase)
-- [ ] Stage 3b - Async API (FastAPI), ML feature table and fraud model
+- [x] Stage 1 — Batch ingestion, medallion layers, star schema, data tests
+- [x] Stage 2 — Streaming ingestion (Kafka/Redpanda), Airflow orchestration
+- [x] Stage 3a — BI dashboard (Metabase)
+- [x] Stage 3b — Async API (FastAPI), ML feature table and decline-risk model
 - [ ] Monitoring: freshness and volume checks, runbook
+- [ ] CI (GitHub Actions) and pytest
