@@ -2,3 +2,6 @@ psycopg2-binary
 dbt-core==1.12.8
 dbt-postgres==1.11.0
 confluent-kafka==2.16.2
+fastapi==0.170.1
+uvicorn==0.58.0
+psycopg[binary]==3.3.11
