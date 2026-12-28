@@ -1,0 +1,12 @@
+transaction_data_platform:
+  target: dev
+  outputs:
+    dev:
+      type: postgres
+      host: localhost
+      port: 5432
+      user: nicole
+      password: "{{ env_var('DBT_PASSWORD', 'local_dev_only') }}"
+      dbname: transactions
+      schema: silver
+      threads: 4

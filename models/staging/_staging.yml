@@ -1,0 +1,43 @@
+version: 2
+
+models:
+  - name: stg_transactions
+    description: >
+      Cleaned transactions from the bronze layer.
+      Deduplicated by transaction_id; invalid rows are
+      routed to stg_transactions_quarantine.
+    columns:
+      - name: transaction_id
+        description: Unique identifier of the transaction.
+        tests:
+          - unique
+          - not_null
+      - name: customer_id
+        description: Customer who made the transaction.
+        tests:
+          - not_null
+      - name: amount
+        description: Transaction amount, always positive.
+        tests:
+          - not_null
+      - name: transaction_ts
+        description: When the transaction happened.
+        tests:
+          - not_null
+
+  - name: stg_transactions_quarantine
+    description: >
+      Rows rejected during cleaning, with the reason.
+      Nothing is silently dropped.
+    columns:
+      - name: quarantine_reason
+        description: Why the row was rejected.
+        tests:
+          - not_null
+          - accepted_values:
+              arguments:
+                values:
+                  - duplicate_transaction_id
+                  - missing_customer_id
+                  - invalid_amount
+                  - invalid_transaction_ts

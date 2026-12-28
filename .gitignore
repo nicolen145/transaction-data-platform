@@ -3,3 +3,7 @@ __pycache__/
 .env
 *.pyc
 .DS_Store
+target/
+logs/
+dbt_packages/
+.user.yml
