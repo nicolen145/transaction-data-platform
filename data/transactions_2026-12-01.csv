@@ -1,0 +1,306 @@
+transaction_id,customer_id,merchant_id,merchant_name,category,amount,currency,transaction_ts,status
+TX00001,28,2,Pharmacy B,health,104.39,ILS,2026-12-08 09:05:00,approved
+TX00002,6,3,Cafe C,food,342.61,ILS,2026-12-15 20:53:00,approved
+TX00003,20,1,SuperMarket A,groceries,576.96,ILS,2026-12-09 22:59:00,approved
+TX00004,30,3,Cafe C,food,581.4,ILS,2026-12-06 14:24:00,approved
+TX00005,26,1,SuperMarket A,groceries,294.18,ILS,2026-12-11 01:14:00,approved
+TX00006,29,5,Gas Station E,transport,650.35,ILS,2026-12-03 06:58:00,approved
+TX00007,5,4,Online Store D,ecommerce,249.42,ILS,2026-12-21 15:25:00,approved
+TX00008,14,5,Gas Station E,transport,809.57,ILS,2026-12-18 17:16:00,declined
+TX00009,16,5,Gas Station E,transport,95.45,ILS,2026-12-12 07:08:00,approved
+TX00010,26,2,Pharmacy B,health,617.23,ILS,2026-12-04 04:40:00,approved
+TX00011,17,4,Online Store D,ecommerce,237.5,ILS,2026-12-13 12:38:00,approved
+TX00012,25,5,Gas Station E,transport,251.14,ILS,2026-12-04 21:56:00,approved
+TX00013,15,2,Pharmacy B,health,17.87,ILS,2026-12-04 09:27:00,approved
+TX00014,28,1,SuperMarket A,groceries,568.39,ILS,2026-12-17 05:32:00,approved
+TX00015,18,2,Pharmacy B,health,858.85,ILS,2026-12-05 11:48:00,approved
+TX00016,4,1,SuperMarket A,groceries,837.25,ILS,2026-12-20 10:31:00,approved
+TX00017,3,5,Gas Station E,transport,90.8,ILS,2026-12-08 01:15:00,declined
+TX00018,5,2,Pharmacy B,health,598.88,ILS,2026-12-03 17:49:00,approved
+TX00019,14,5,Gas Station E,transport,868.46,ILS,2026-12-09 16:55:00,approved
+TX00020,15,3,Cafe C,food,811.16,ILS,2026-12-10 12:42:00,declined
+TX00021,11,1,SuperMarket A,groceries,33.62,ILS,2026-12-04 07:14:00,approved
+TX00022,23,1,SuperMarket A,groceries,573.53,ILS,2026-12-19 07:00:00,approved
+TX00023,3,3,Cafe C,food,470.03,ILS,2026-12-03 01:55:00,approved
+TX00024,24,2,Pharmacy B,health,842.93,ILS,2026-12-16 06:34:00,declined
+TX00025,7,4,Online Store D,ecommerce,98.48,ILS,2026-12-08 15:51:00,declined
+TX00026,28,4,Online Store D,ecommerce,660.23,ILS,2026-12-12 13:26:00,approved
+TX00027,26,3,Cafe C,food,777.58,ILS,2026-12-02 12:46:00,approved
+TX00028,5,4,Online Store D,ecommerce,388.37,ILS,2026-12-07 06:34:00,approved
+TX00029,15,1,SuperMarket A,groceries,730.1,ILS,2026-12-15 07:55:00,approved
+TX00030,3,1,SuperMarket A,groceries,834.83,ILS,2026-12-02 20:34:00,approved
+TX00031,7,4,Online Store D,ecommerce,780.22,ILS,2026-12-06 13:31:00,approved
+TX00032,9,4,Online Store D,ecommerce,834.97,ILS,2026-12-06 12:00:00,declined
+TX00033,22,5,Gas Station E,transport,650.79,ILS,2026-12-10 13:44:00,approved
+TX00034,19,1,SuperMarket A,groceries,666.13,ILS,2026-12-07 09:13:00,approved
+TX00035,16,5,Gas Station E,transport,460.02,ILS,2026-12-11 01:03:00,approved
+TX00036,3,2,Pharmacy B,health,541.61,ILS,2026-12-02 16:05:00,approved
+TX00037,8,5,Gas Station E,transport,527.34,ILS,2026-12-13 03:56:00,approved
+TX00038,19,5,Gas Station E,transport,477.66,ILS,2026-12-20 02:26:00,approved
+TX00039,8,3,Cafe C,food,250.07,ILS,2026-12-07 21:45:00,approved
+TX00040,30,3,Cafe C,food,680.4,ILS,2026-12-21 09:29:00,approved
+TX00041,4,5,Gas Station E,transport,79.84,ILS,2026-12-01 14:39:00,approved
+TX00042,29,3,Cafe C,food,75.88,ILS,2026-12-17 08:08:00,approved
+TX00043,27,4,Online Store D,ecommerce,495.75,ILS,2026-12-12 09:10:00,approved
+TX00044,22,1,SuperMarket A,groceries,738.14,ILS,2026-12-20 20:33:00,approved
+TX00045,29,1,SuperMarket A,groceries,109.73,ILS,2026-12-04 04:16:00,approved
+TX00046,23,2,Pharmacy B,health,318.45,ILS,2026-12-09 09:38:00,approved
+TX00047,3,1,SuperMarket A,groceries,576.34,ILS,2026-12-17 15:16:00,approved
+TX00048,21,2,Pharmacy B,health,882.12,ILS,2026-12-02 00:21:00,approved
+TX00049,18,4,Online Store D,ecommerce,23.56,ILS,2026-12-15 17:45:00,approved
+TX00050,19,3,Cafe C,food,503.98,ILS,2026-12-05 17:02:00,declined
+TX00051,29,3,Cafe C,food,840.78,ILS,2026-12-05 01:19:00,approved
+TX00052,22,2,Pharmacy B,health,105.97,ILS,2026-12-12 06:43:00,declined
+TX00053,28,2,Pharmacy B,health,158.81,ILS,2026-12-20 23:09:00,approved
+TX00054,26,3,Cafe C,food,838.77,ILS,2026-12-14 00:11:00,approved
+TX00055,13,1,SuperMarket A,groceries,786.87,ILS,2026-12-09 05:50:00,declined
+TX00056,12,4,Online Store D,ecommerce,285.09,ILS,2026-12-08 06:52:00,approved
+TX00057,13,2,Pharmacy B,health,305.51,ILS,2026-12-08 00:42:00,approved
+TX00058,13,5,Gas Station E,transport,616.37,ILS,2026-12-09 11:41:00,approved
+TX00059,6,3,Cafe C,food,528.82,ILS,2026-12-01 03:56:00,approved
+TX00060,12,4,Online Store D,ecommerce,659.76,ILS,2026-12-02 03:38:00,approved
+TX00061,13,1,SuperMarket A,groceries,811.06,ILS,2026-12-14 19:32:00,approved
+TX00062,1,4,Online Store D,ecommerce,475.13,ILS,2026-12-09 01:45:00,approved
+TX00063,20,3,Cafe C,food,292.82,ILS,2026-12-12 13:04:00,approved
+TX00064,11,4,Online Store D,ecommerce,371.12,ILS,2026-12-10 16:19:00,approved
+TX00065,22,4,Online Store D,ecommerce,847.22,ILS,2026-12-18 04:12:00,approved
+TX00066,18,4,Online Store D,ecommerce,752.85,ILS,2026-12-20 18:19:00,approved
+TX00067,20,5,Gas Station E,transport,594.41,ILS,2026-12-10 06:27:00,declined
+TX00068,17,2,Pharmacy B,health,433.77,ILS,2026-12-15 14:43:00,approved
+TX00069,11,5,Gas Station E,transport,97.65,ILS,2026-12-03 09:32:00,approved
+TX00070,5,2,Pharmacy B,health,36.62,ILS,2026-12-10 07:51:00,approved
+TX00071,15,1,SuperMarket A,groceries,381.78,ILS,2026-12-16 19:54:00,approved
+TX00072,5,2,Pharmacy B,health,595.61,ILS,2026-12-13 15:25:00,approved
+TX00073,26,2,Pharmacy B,health,862.8,ILS,2026-12-04 13:14:00,declined
+TX00074,15,1,SuperMarket A,groceries,133.01,ILS,2026-12-02 17:15:00,declined
+TX00075,25,3,Cafe C,food,803.91,ILS,2026-12-17 17:38:00,declined
+TX00076,24,2,Pharmacy B,health,777.42,ILS,2026-12-18 14:57:00,declined
+TX00077,25,3,Cafe C,food,703.24,ILS,2026-12-09 07:53:00,declined
+TX00078,3,4,Online Store D,ecommerce,646.49,ILS,2026-12-21 07:17:00,approved
+TX00079,3,5,Gas Station E,transport,137.46,ILS,2026-12-09 10:20:00,approved
+TX00080,3,2,Pharmacy B,health,382.16,ILS,2026-12-13 22:09:00,approved
+TX00081,7,1,SuperMarket A,groceries,752.11,ILS,2026-12-18 14:26:00,declined
+TX00082,13,5,Gas Station E,transport,437.13,ILS,2026-12-19 22:01:00,approved
+TX00083,18,4,Online Store D,ecommerce,676.55,ILS,2026-12-10 12:54:00,approved
+TX00084,16,4,Online Store D,ecommerce,40.69,ILS,2026-12-16 07:17:00,approved
+TX00085,30,4,Online Store D,ecommerce,127.95,ILS,2026-12-13 23:10:00,approved
+TX00086,3,1,SuperMarket A,groceries,583.83,ILS,2026-12-13 18:36:00,approved
+TX00087,13,3,Cafe C,food,304.71,ILS,2026-12-15 05:03:00,declined
+TX00088,9,4,Online Store D,ecommerce,680.53,ILS,2026-12-11 10:48:00,declined
+TX00089,24,1,SuperMarket A,groceries,492.39,ILS,2026-12-09 02:30:00,approved
+TX00090,25,1,SuperMarket A,groceries,42.46,ILS,2026-12-08 20:04:00,approved
+TX00091,8,2,Pharmacy B,health,126.71,ILS,2026-12-07 00:39:00,approved
+TX00092,25,3,Cafe C,food,341.47,ILS,2026-12-19 06:29:00,approved
+TX00093,1,5,Gas Station E,transport,837.07,ILS,2026-12-06 09:06:00,declined
+TX00094,19,1,SuperMarket A,groceries,626.19,ILS,2026-12-13 22:12:00,approved
+TX00095,28,3,Cafe C,food,620.57,ILS,2026-12-04 22:49:00,approved
+TX00096,14,5,Gas Station E,transport,600.45,ILS,2026-12-19 01:22:00,approved
+TX00097,28,1,SuperMarket A,groceries,386.75,ILS,2026-12-17 20:21:00,declined
+TX00098,23,4,Online Store D,ecommerce,150.4,ILS,2026-12-04 13:23:00,approved
+TX00099,26,5,Gas Station E,transport,828.86,ILS,2026-12-17 20:17:00,declined
+TX00100,9,5,Gas Station E,transport,300.24,ILS,2026-12-15 13:52:00,approved
+TX00101,8,4,Online Store D,ecommerce,679.17,ILS,2026-12-03 08:56:00,declined
+TX00102,6,3,Cafe C,food,446.48,ILS,2026-12-11 00:31:00,approved
+TX00103,23,5,Gas Station E,transport,793.9,ILS,2026-12-09 10:17:00,approved
+TX00104,24,2,Pharmacy B,health,374.69,ILS,2026-12-17 06:05:00,approved
+TX00105,15,4,Online Store D,ecommerce,716.75,ILS,2026-12-16 20:45:00,approved
+TX00106,10,2,Pharmacy B,health,602.6,ILS,2026-12-10 07:25:00,approved
+TX00107,14,3,Cafe C,food,897.02,ILS,2026-12-16 17:33:00,approved
+TX00108,10,3,Cafe C,food,237.49,ILS,2026-12-12 22:29:00,approved
+TX00109,25,5,Gas Station E,transport,625.79,ILS,2026-12-07 10:07:00,approved
+TX00110,24,3,Cafe C,food,536.78,ILS,2026-12-07 23:30:00,approved
+TX00111,12,2,Pharmacy B,health,173.81,ILS,2026-12-04 06:18:00,approved
+TX00112,2,1,SuperMarket A,groceries,504.72,ILS,2026-12-18 04:17:00,approved
+TX00113,19,1,SuperMarket A,groceries,266.64,ILS,2026-12-21 15:06:00,declined
+TX00114,9,1,SuperMarket A,groceries,847.84,ILS,2026-12-15 10:11:00,declined
+TX00115,3,4,Online Store D,ecommerce,525.66,ILS,2026-12-04 02:25:00,approved
+TX00116,10,5,Gas Station E,transport,90.39,ILS,2026-12-05 04:51:00,approved
+TX00117,20,4,Online Store D,ecommerce,542.57,ILS,2026-12-04 17:48:00,approved
+TX00118,10,4,Online Store D,ecommerce,776.25,ILS,2026-12-17 12:28:00,declined
+TX00119,20,1,SuperMarket A,groceries,864.7,ILS,2026-12-10 18:39:00,approved
+TX00120,22,3,Cafe C,food,86.85,ILS,2026-12-07 20:13:00,approved
+TX00121,1,2,Pharmacy B,health,376.54,ILS,2026-12-06 17:04:00,declined
+TX00122,23,3,Cafe C,food,265.21,ILS,2026-12-10 01:14:00,declined
+TX00123,26,3,Cafe C,food,715.25,ILS,2026-12-03 21:14:00,approved
+TX00124,21,2,Pharmacy B,health,146.86,ILS,2026-12-14 03:34:00,approved
+TX00125,26,2,Pharmacy B,health,287.24,ILS,2026-12-05 02:03:00,approved
+TX00126,23,3,Cafe C,food,371.22,ILS,2026-12-15 03:29:00,approved
+TX00127,3,4,Online Store D,ecommerce,544.26,ILS,2026-12-17 17:31:00,declined
+TX00128,3,1,SuperMarket A,groceries,217.6,ILS,2026-12-11 19:16:00,approved
+TX00129,16,2,Pharmacy B,health,474.28,ILS,2026-12-09 18:02:00,declined
+TX00130,21,4,Online Store D,ecommerce,735.61,ILS,2026-12-09 05:37:00,approved
+TX00131,11,3,Cafe C,food,608.07,ILS,2026-12-16 11:26:00,approved
+TX00132,10,4,Online Store D,ecommerce,601.39,ILS,2026-12-11 13:44:00,declined
+TX00133,11,1,SuperMarket A,groceries,238.37,ILS,2026-12-18 01:29:00,approved
+TX00134,22,1,SuperMarket A,groceries,784.39,ILS,2026-12-13 16:52:00,declined
+TX00135,12,5,Gas Station E,transport,566.03,ILS,2026-12-14 01:12:00,declined
+TX00136,7,1,SuperMarket A,groceries,251.34,ILS,2026-12-21 14:48:00,approved
+TX00137,4,4,Online Store D,ecommerce,40.55,ILS,2026-12-10 14:56:00,approved
+TX00138,18,1,SuperMarket A,groceries,376.07,ILS,2026-12-06 09:35:00,approved
+TX00139,16,2,Pharmacy B,health,840.4,ILS,2026-12-04 14:07:00,approved
+TX00140,27,4,Online Store D,ecommerce,442.01,ILS,2026-12-17 22:17:00,declined
+TX00141,13,2,Pharmacy B,health,183.69,ILS,2026-12-08 14:35:00,approved
+TX00142,11,4,Online Store D,ecommerce,841.81,ILS,2026-12-03 08:49:00,approved
+TX00143,27,3,Cafe C,food,534.44,ILS,2026-12-01 09:46:00,declined
+TX00144,12,4,Online Store D,ecommerce,309.21,ILS,2026-12-05 14:34:00,declined
+TX00145,23,2,Pharmacy B,health,226.34,ILS,2026-12-15 10:55:00,declined
+TX00146,24,3,Cafe C,food,433.58,ILS,2026-12-08 13:02:00,declined
+TX00147,16,2,Pharmacy B,health,868.87,ILS,2026-12-13 21:50:00,approved
+TX00148,28,1,SuperMarket A,groceries,762.86,ILS,2026-12-17 18:21:00,approved
+TX00149,14,2,Pharmacy B,health,785.78,ILS,2026-12-17 14:00:00,approved
+TX00150,11,3,Cafe C,food,566.58,ILS,2026-12-03 15:50:00,declined
+TX00151,28,3,Cafe C,food,611.81,ILS,2026-12-21 02:54:00,declined
+TX00152,28,4,Online Store D,ecommerce,493.8,ILS,2026-12-11 20:45:00,approved
+TX00153,8,3,Cafe C,food,675.89,ILS,2026-12-08 20:43:00,declined
+TX00154,15,1,SuperMarket A,groceries,162.23,ILS,2026-12-04 20:45:00,approved
+TX00155,10,1,SuperMarket A,groceries,332.24,ILS,2026-12-01 01:20:00,declined
+TX00156,19,4,Online Store D,ecommerce,618.39,ILS,2026-12-05 07:33:00,approved
+TX00157,28,5,Gas Station E,transport,353.55,ILS,2026-12-06 05:05:00,approved
+TX00158,15,2,Pharmacy B,health,579.55,ILS,2026-12-16 18:09:00,declined
+TX00159,29,4,Online Store D,ecommerce,269.55,ILS,2026-12-09 21:00:00,approved
+TX00160,10,5,Gas Station E,transport,580.46,ILS,2026-12-03 14:22:00,declined
+TX00161,7,3,Cafe C,food,899.45,ILS,2026-12-09 14:54:00,declined
+TX00162,12,5,Gas Station E,transport,523.71,ILS,2026-12-04 07:24:00,approved
+TX00163,1,3,Cafe C,food,515.85,ILS,2026-12-01 21:25:00,approved
+TX00164,25,3,Cafe C,food,721.99,ILS,2026-12-20 23:31:00,approved
+TX00165,9,5,Gas Station E,transport,614.82,ILS,2026-12-08 20:12:00,approved
+TX00166,10,1,SuperMarket A,groceries,712.92,ILS,2026-12-21 03:57:00,approved
+TX00167,3,2,Pharmacy B,health,820.02,ILS,2026-12-19 11:46:00,approved
+TX00168,26,2,Pharmacy B,health,492.38,ILS,2026-12-14 05:12:00,approved
+TX00169,27,3,Cafe C,food,160.62,ILS,2026-12-17 16:58:00,declined
+TX00170,26,3,Cafe C,food,116.93,ILS,2026-12-10 23:55:00,approved
+TX00171,28,4,Online Store D,ecommerce,727.06,ILS,2026-12-05 07:55:00,approved
+TX00172,18,3,Cafe C,food,124.38,ILS,2026-12-03 12:00:00,approved
+TX00173,4,3,Cafe C,food,612.23,ILS,2026-12-09 18:24:00,declined
+TX00174,11,5,Gas Station E,transport,825.0,ILS,2026-12-01 19:56:00,approved
+TX00175,30,4,Online Store D,ecommerce,635.45,ILS,2026-12-21 02:40:00,declined
+TX00176,10,1,SuperMarket A,groceries,896.4,ILS,2026-12-04 04:02:00,approved
+TX00177,5,5,Gas Station E,transport,358.95,ILS,2026-12-04 07:56:00,approved
+TX00178,29,2,Pharmacy B,health,382.17,ILS,2026-12-18 13:37:00,approved
+TX00179,2,3,Cafe C,food,625.9,ILS,2026-12-16 19:26:00,approved
+TX00180,4,3,Cafe C,food,883.12,ILS,2026-12-15 14:15:00,approved
+TX00181,13,1,SuperMarket A,groceries,259.16,ILS,2026-12-18 20:22:00,approved
+TX00182,21,2,Pharmacy B,health,580.95,ILS,2026-12-15 02:42:00,approved
+TX00183,26,2,Pharmacy B,health,514.65,ILS,2026-12-02 10:15:00,approved
+TX00184,27,2,Pharmacy B,health,784.68,ILS,2026-12-18 06:37:00,approved
+TX00185,28,3,Cafe C,food,885.86,ILS,2026-12-05 19:00:00,approved
+TX00186,4,2,Pharmacy B,health,600.04,ILS,2026-12-18 08:51:00,approved
+TX00187,19,2,Pharmacy B,health,301.54,ILS,2026-12-05 00:22:00,approved
+TX00188,17,4,Online Store D,ecommerce,115.58,ILS,2026-12-09 01:08:00,approved
+TX00189,17,3,Cafe C,food,540.39,ILS,2026-12-16 14:49:00,declined
+TX00190,24,1,SuperMarket A,groceries,708.16,ILS,2026-12-17 07:39:00,approved
+TX00191,16,1,SuperMarket A,groceries,764.86,ILS,2026-12-15 20:01:00,declined
+TX00192,3,4,Online Store D,ecommerce,810.85,ILS,2026-12-04 15:45:00,approved
+TX00193,9,2,Pharmacy B,health,567.52,ILS,2026-12-20 04:04:00,approved
+TX00194,15,3,Cafe C,food,462.41,ILS,2026-12-13 19:33:00,declined
+TX00195,24,5,Gas Station E,transport,780.96,ILS,2026-12-04 22:07:00,declined
+TX00196,27,3,Cafe C,food,416.35,ILS,2026-12-15 07:26:00,declined
+TX00197,22,3,Cafe C,food,240.58,ILS,2026-12-04 10:27:00,approved
+TX00198,3,1,SuperMarket A,groceries,397.21,ILS,2026-12-16 02:05:00,approved
+TX00199,18,5,Gas Station E,transport,512.09,ILS,2026-12-05 17:03:00,approved
+TX00200,28,4,Online Store D,ecommerce,825.52,ILS,2026-12-14 11:55:00,approved
+TX00201,4,3,Cafe C,food,526.46,ILS,2026-12-10 19:19:00,approved
+TX00202,28,2,Pharmacy B,health,110.77,ILS,2026-12-05 21:30:00,approved
+TX00203,26,2,Pharmacy B,health,394.76,ILS,2026-12-04 08:36:00,approved
+TX00204,1,3,Cafe C,food,174.67,ILS,2026-12-20 21:53:00,approved
+TX00205,28,2,Pharmacy B,health,141.78,ILS,2026-12-11 11:00:00,declined
+TX00206,3,1,SuperMarket A,groceries,675.31,ILS,2026-12-03 04:47:00,approved
+TX00207,6,3,Cafe C,food,342.5,ILS,2026-12-13 13:29:00,approved
+TX00208,5,1,SuperMarket A,groceries,154.31,ILS,2026-12-19 19:05:00,approved
+TX00209,16,4,Online Store D,ecommerce,552.26,ILS,2026-12-03 08:28:00,declined
+TX00210,4,5,Gas Station E,transport,320.48,ILS,2026-12-09 06:48:00,approved
+TX00211,16,5,Gas Station E,transport,481.34,ILS,2026-12-10 21:43:00,approved
+TX00212,2,5,Gas Station E,transport,21.8,ILS,2026-12-02 07:25:00,approved
+TX00213,10,3,Cafe C,food,305.39,ILS,2026-12-07 04:48:00,approved
+TX00214,5,2,Pharmacy B,health,351.48,ILS,2026-12-16 23:27:00,approved
+TX00215,3,3,Cafe C,food,366.41,ILS,2026-12-17 17:53:00,approved
+TX00216,28,1,SuperMarket A,groceries,292.06,ILS,2026-12-14 00:29:00,declined
+TX00217,10,4,Online Store D,ecommerce,116.93,ILS,2026-12-19 12:45:00,approved
+TX00218,15,5,Gas Station E,transport,751.34,ILS,2026-12-11 05:51:00,approved
+TX00219,8,1,SuperMarket A,groceries,400.57,ILS,2026-12-03 13:54:00,declined
+TX00220,24,3,Cafe C,food,315.47,ILS,2026-12-17 02:25:00,approved
+TX00221,17,1,SuperMarket A,groceries,466.31,ILS,2026-12-06 02:32:00,approved
+TX00222,8,2,Pharmacy B,health,105.98,ILS,2026-12-12 23:52:00,approved
+TX00223,25,2,Pharmacy B,health,686.85,ILS,2026-12-07 05:38:00,approved
+TX00224,25,4,Online Store D,ecommerce,513.91,ILS,2026-12-06 20:31:00,declined
+TX00225,11,5,Gas Station E,transport,779.86,ILS,2026-12-19 20:40:00,approved
+TX00226,15,4,Online Store D,ecommerce,573.78,ILS,2026-12-05 14:04:00,approved
+TX00227,3,5,Gas Station E,transport,289.71,ILS,2026-12-19 01:22:00,declined
+TX00228,3,3,Cafe C,food,585.53,ILS,2026-12-02 01:23:00,approved
+TX00229,15,4,Online Store D,ecommerce,528.59,ILS,2026-12-20 19:32:00,approved
+TX00230,11,2,Pharmacy B,health,550.43,ILS,2026-12-15 18:41:00,approved
+TX00231,23,3,Cafe C,food,89.63,ILS,2026-12-02 14:06:00,approved
+TX00232,15,4,Online Store D,ecommerce,478.8,ILS,2026-12-02 07:45:00,approved
+TX00233,13,3,Cafe C,food,376.76,ILS,2026-12-12 11:58:00,approved
+TX00234,3,3,Cafe C,food,306.78,ILS,2026-12-20 01:50:00,declined
+TX00235,28,5,Gas Station E,transport,148.08,ILS,2026-12-10 08:46:00,approved
+TX00236,10,3,Cafe C,food,871.41,ILS,2026-12-19 21:09:00,declined
+TX00237,10,1,SuperMarket A,groceries,509.65,ILS,2026-12-05 19:45:00,approved
+TX00238,3,5,Gas Station E,transport,586.73,ILS,2026-12-05 21:44:00,declined
+TX00239,10,3,Cafe C,food,174.53,ILS,2026-12-17 11:01:00,approved
+TX00240,5,2,Pharmacy B,health,152.13,ILS,2026-12-11 15:12:00,approved
+TX00241,27,5,Gas Station E,transport,668.7,ILS,2026-12-04 16:49:00,approved
+TX00242,13,5,Gas Station E,transport,151.51,ILS,2026-12-11 19:08:00,approved
+TX00243,2,4,Online Store D,ecommerce,378.61,ILS,2026-12-20 05:46:00,approved
+TX00244,8,4,Online Store D,ecommerce,487.6,ILS,2026-12-15 19:18:00,approved
+TX00245,15,5,Gas Station E,transport,423.59,ILS,2026-12-16 06:23:00,approved
+TX00246,6,4,Online Store D,ecommerce,737.95,ILS,2026-12-13 16:33:00,approved
+TX00247,28,4,Online Store D,ecommerce,343.52,ILS,2026-12-09 01:41:00,approved
+TX00248,25,1,SuperMarket A,groceries,156.88,ILS,2026-12-17 03:18:00,declined
+TX00249,3,4,Online Store D,ecommerce,852.58,ILS,2026-12-17 04:53:00,approved
+TX00250,14,1,SuperMarket A,groceries,62.13,ILS,2026-12-15 11:59:00,approved
+TX00251,8,3,Cafe C,food,39.95,ILS,2026-12-08 12:05:00,approved
+TX00252,5,2,Pharmacy B,health,48.9,ILS,2026-12-21 10:50:00,declined
+TX00253,20,4,Online Store D,ecommerce,19.65,ILS,2026-12-05 22:30:00,approved
+TX00254,18,2,Pharmacy B,health,847.1,ILS,2026-12-01 08:13:00,declined
+TX00255,4,3,Cafe C,food,57.26,ILS,2026-12-04 09:15:00,declined
+TX00256,4,1,SuperMarket A,groceries,755.47,ILS,2026-12-21 19:29:00,declined
+TX00257,19,5,Gas Station E,transport,229.12,ILS,2026-12-20 17:01:00,approved
+TX00258,12,5,Gas Station E,transport,227.9,ILS,2026-12-10 13:00:00,declined
+TX00259,17,1,SuperMarket A,groceries,877.57,ILS,2026-12-06 21:42:00,approved
+TX00260,18,5,Gas Station E,transport,33.0,ILS,2026-12-17 17:32:00,declined
+TX00261,9,3,Cafe C,food,676.38,ILS,2026-12-02 20:24:00,approved
+TX00262,25,1,SuperMarket A,groceries,529.98,ILS,2026-12-03 11:15:00,approved
+TX00263,11,5,Gas Station E,transport,734.96,ILS,2026-12-05 01:22:00,approved
+TX00264,26,2,Pharmacy B,health,134.34,ILS,2026-12-15 22:30:00,declined
+TX00265,26,1,SuperMarket A,groceries,191.53,ILS,2026-12-02 09:12:00,approved
+TX00266,27,4,Online Store D,ecommerce,495.58,ILS,2026-12-11 09:32:00,approved
+TX00267,12,3,Cafe C,food,777.99,ILS,2026-12-02 20:12:00,approved
+TX00268,26,1,SuperMarket A,groceries,340.7,ILS,2026-12-21 10:17:00,declined
+TX00269,16,2,Pharmacy B,health,627.48,ILS,2026-12-15 12:21:00,approved
+TX00270,24,1,SuperMarket A,groceries,390.68,ILS,2026-12-17 08:51:00,declined
+TX00271,11,3,Cafe C,food,105.8,ILS,2026-12-20 05:34:00,approved
+TX00272,23,5,Gas Station E,transport,392.11,ILS,2026-12-10 09:28:00,declined
+TX00273,20,3,Cafe C,food,898.36,ILS,2026-12-12 14:02:00,approved
+TX00274,12,4,Online Store D,ecommerce,469.08,ILS,2026-12-21 01:04:00,approved
+TX00275,22,5,Gas Station E,transport,706.46,ILS,2026-12-01 04:54:00,approved
+TX00276,12,3,Cafe C,food,353.83,ILS,2026-12-05 02:15:00,approved
+TX00277,12,4,Online Store D,ecommerce,344.23,ILS,2026-12-20 04:43:00,approved
+TX00278,13,3,Cafe C,food,293.23,ILS,2026-12-19 04:33:00,approved
+TX00279,16,2,Pharmacy B,health,473.2,ILS,2026-12-08 03:01:00,approved
+TX00280,7,4,Online Store D,ecommerce,896.78,ILS,2026-12-09 08:45:00,approved
+TX00281,28,2,Pharmacy B,health,80.54,ILS,2026-12-16 06:07:00,approved
+TX00282,22,3,Cafe C,food,322.47,ILS,2026-12-15 02:51:00,approved
+TX00283,28,3,Cafe C,food,154.39,ILS,2026-12-18 17:18:00,approved
+TX00284,7,1,SuperMarket A,groceries,715.98,ILS,2026-12-12 16:14:00,approved
+TX00285,19,5,Gas Station E,transport,341.49,ILS,2026-12-16 00:23:00,approved
+TX00286,13,3,Cafe C,food,899.64,ILS,2026-12-20 02:04:00,declined
+TX00287,27,4,Online Store D,ecommerce,523.79,ILS,2026-12-17 13:49:00,approved
+TX00288,15,4,Online Store D,ecommerce,616.9,ILS,2026-12-11 20:04:00,approved
+TX00289,6,5,Gas Station E,transport,694.49,ILS,2026-12-05 17:40:00,approved
+TX00290,27,1,SuperMarket A,groceries,124.88,ILS,2026-12-14 16:58:00,approved
+TX00291,30,3,Cafe C,food,642.76,ILS,2026-12-10 05:10:00,approved
+TX00292,9,1,SuperMarket A,groceries,188.73,ILS,2026-12-17 09:54:00,approved
+TX00293,18,5,Gas Station E,transport,97.68,ILS,2026-12-05 20:19:00,approved
+TX00294,22,2,Pharmacy B,health,567.66,ILS,2026-12-19 18:09:00,approved
+TX00295,3,1,SuperMarket A,groceries,55.23,ILS,2026-12-19 01:52:00,approved
+TX00296,14,5,Gas Station E,transport,562.03,ILS,2026-12-21 06:49:00,approved
+TX00297,21,3,Cafe C,food,861.64,ILS,2026-12-16 20:34:00,declined
+TX00298,15,3,Cafe C,food,79.58,ILS,2026-12-08 21:25:00,approved
+TX00299,15,4,Online Store D,ecommerce,195.56,ILS,2026-12-06 14:26:00,approved
+TX00300,13,3,Cafe C,food,130.73,ILS,2026-12-11 22:20:00,approved
+TX00001,28,2,Pharmacy B,health,104.39,ILS,2026-12-08 09:05:00,approved
+TX99901,,2,Pharmacy B,health,120.00,ILS,2026-12-10 10:00:00,approved
+TX99902,5,1,SuperMarket A,groceries,-50.00,ILS,2026-12-10 11:00:00,approved
+TX99903,7,3,Cafe C,food,abc,ILS,2026-12-10 12:00:00,approved
+TX99904,9,4,Online Store D,ecommerce,200.00,ILS,not-a-date,approved

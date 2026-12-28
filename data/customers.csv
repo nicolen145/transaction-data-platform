@@ -1,0 +1,32 @@
+customer_id,full_name,city,segment,updated_at
+1,Customer 1,Netivot,standard,2026-12-01 09:00:00
+2,Customer 2,Ashkelon,standard,2026-12-01 09:00:00
+3,Customer 3,Beer Sheva,standard,2026-12-01 09:00:00
+4,Customer 4,Netivot,platinum,2026-12-01 09:00:00
+5,Customer 5,Tel Aviv,standard,2026-12-01 09:00:00
+6,Customer 6,Tel Aviv,gold,2026-12-01 09:00:00
+7,Customer 7,Netivot,standard,2026-12-01 09:00:00
+8,Customer 8,Netivot,standard,2026-12-01 09:00:00
+9,Customer 9,Beer Sheva,platinum,2026-12-01 09:00:00
+10,Customer 10,Tel Aviv,standard,2026-12-01 09:00:00
+11,Customer 11,Tel Aviv,standard,2026-12-01 09:00:00
+12,Customer 12,Tel Aviv,gold,2026-12-01 09:00:00
+13,Customer 13,Beer Sheva,gold,2026-12-01 09:00:00
+14,Customer 14,Tel Aviv,gold,2026-12-01 09:00:00
+15,Customer 15,Netivot,standard,2026-12-01 09:00:00
+16,Customer 16,Sderot,gold,2026-12-01 09:00:00
+17,Customer 17,Ashkelon,standard,2026-12-01 09:00:00
+18,Customer 18,Beer Sheva,gold,2026-12-01 09:00:00
+19,Customer 19,Netivot,standard,2026-12-01 09:00:00
+20,Customer 20,Sderot,standard,2026-12-01 09:00:00
+21,Customer 21,Ashkelon,gold,2026-12-01 09:00:00
+22,Customer 22,Tel Aviv,gold,2026-12-01 09:00:00
+23,Customer 23,Netivot,platinum,2026-12-01 09:00:00
+24,Customer 24,Sderot,platinum,2026-12-01 09:00:00
+25,Customer 25,Netivot,gold,2026-12-01 09:00:00
+26,Customer 26,Netivot,platinum,2026-12-01 09:00:00
+27,Customer 27,Ashkelon,platinum,2026-12-01 09:00:00
+28,Customer 28,Tel Aviv,gold,2026-12-01 09:00:00
+29,Customer 29,Tel Aviv,standard,2026-12-01 09:00:00
+30,Customer 30,Netivot,standard,2026-12-01 09:00:00
+3,Customer 3,Beer Sheva,gold,2026-12-20 09:00:00
