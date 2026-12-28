@@ -42,7 +42,7 @@ load_bronze ──► consume_stream ──► dbt_build
 ![Transactions Overview dashboard](docs/dashboard.png)
 
 Revenue by customer segment and merchant category, daily revenue trend,
-and decline rate — all querying the gold layer.
+and decline rate - all querying the gold layer.
 
 ## Key design decisions
 
@@ -153,9 +153,9 @@ being predicted, which would leak the label.
 
 ## Roadmap
 
-- [x] Stage 1 — Batch ingestion, medallion layers, star schema, data tests
-- [x] Stage 2 — Streaming ingestion (Kafka/Redpanda), Airflow orchestration
-- [x] Stage 3a — BI dashboard (Metabase)
-- [x] Stage 3b — Async API (FastAPI), ML feature table and decline-risk model
+- [x] Stage 1 - Batch ingestion, medallion layers, star schema, data tests
+- [x] Stage 2 - Streaming ingestion (Kafka/Redpanda), Airflow orchestration
+- [x] Stage 3a - BI dashboard (Metabase)
+- [x] Stage 3b - Async API (FastAPI), ML feature table and decline-risk model
 - [ ] Monitoring: freshness and volume checks, runbook
 - [ ] CI (GitHub Actions) and pytest
