@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: fact_transactions
+    description: >
+      One row per cleaned transaction, joined to the
+      customer version that was valid at transaction time.
+    columns:
+      - name: transaction_id
+        tests:
+          - unique
+          - not_null
+      - name: customer_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_customer')
+                field: customer_key
+      - name: merchant_key
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_merchant')
+                field: merchant_key
+      - name: date_day
+        tests:
+          - not_null
+          - relationships:
+              arguments:
+                to: ref('dim_date')
+                field: date_day
+      - name: amount
+        tests:
+          - not_null
+
+  - name: dim_customer
+    description: Customer dimension with SCD Type 2 history.
+    columns:
+      - name: customer_key
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_merchant
+    description: Merchant dimension.
+    columns:
+      - name: merchant_key
+        tests:
+          - unique
+          - not_null
+
+  - name: dim_date
+    description: Calendar dimension, one row per day.
+    columns:
+      - name: date_day
+        tests:
+          - unique
+          - not_null

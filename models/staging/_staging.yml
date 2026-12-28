@@ -41,3 +41,19 @@ models:
                   - missing_customer_id
                   - invalid_amount
                   - invalid_transaction_ts
+
+  - name: stg_customers
+    description: >
+      Customers from the bronze layer. One row per
+      customer version; a customer who changed city
+      or segment appears more than once.
+    columns:
+      - name: customer_id
+        description: Customer identifier. Not unique here by design.
+        tests:
+          - not_null
+      - name: updated_at
+        description: When this version of the customer became effective.
+        tests:
+          - not_null
+
