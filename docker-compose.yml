@@ -59,9 +59,22 @@ services:
     depends_on:
       - postgres
       - redpanda
+  
+  metabase:
+    image: metabase/metabase:latest
+    container_name: transaction-platform-metabase
+    ports:
+      - "3000:3000"
+    environment:
+      MB_DB_FILE: /metabase-data/metabase.db
+    volumes:
+      - metabase-data:/metabase-data
+    depends_on:
+      - postgres
 
 
 volumes:
   pgdata:
   redpanda-data:
   airflow-data:
+  metabase-data:
