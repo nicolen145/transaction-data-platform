@@ -39,7 +39,7 @@ load_bronze ──► consume_stream ──► dbt_build
 ![Transactions Overview dashboard](docs/dashboard.png)
 
 Revenue by customer segment and merchant category, daily revenue trend,
-and decline rate — all querying the gold layer.
+and decline rate - all querying the gold layer.
 
 ## Key design decisions
 
@@ -136,8 +136,8 @@ After streaming ingestion the fact table holds 350 transactions
 
 ## Roadmap
 
-- [x] Stage 1 — Batch ingestion, medallion layers, star schema, data tests
-- [x] Stage 2 — Streaming ingestion (Kafka/Redpanda), Airflow orchestration
-- [x] Stage 3a — BI dashboard (Metabase)
-- [ ] Stage 3b — Async API (FastAPI), ML feature table and fraud model
+- [x] Stage 1 - Batch ingestion, medallion layers, star schema, data tests
+- [x] Stage 2 - Streaming ingestion (Kafka/Redpanda), Airflow orchestration
+- [x] Stage 3a - BI dashboard (Metabase)
+- [ ] Stage 3b - Async API (FastAPI), ML feature table and fraud model
 - [ ] Monitoring: freshness and volume checks, runbook
