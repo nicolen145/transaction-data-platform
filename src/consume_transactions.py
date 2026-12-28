@@ -6,12 +6,12 @@ clean and model them with no changes.
 """
 
 import json
-
+import os
 import psycopg2
 from confluent_kafka import Consumer
 
 CONNECTION = dict(
-    host="localhost",
+    host=os.environ.get("DB_HOST", "localhost"),
     port=5432,
     dbname="transactions",
     user="nicole",
@@ -28,7 +28,7 @@ INSERT INTO bronze.raw_transactions (
 
 def main():
     consumer = Consumer({
-        "bootstrap.servers": "localhost:19092",
+        "bootstrap.servers": os.environ.get("KAFKA_BOOTSTRAP", "localhost:19092"),
         "group.id": "bronze-loader",
         "auto.offset.reset": "earliest",
         "enable.auto.commit": False,

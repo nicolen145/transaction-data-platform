@@ -6,13 +6,13 @@ Even the broken rows go in as-is. Cleaning happens later, in silver.
 
 import csv
 from pathlib import Path
-
+import os
 import psycopg2
 
 DATA_DIR = Path(__file__).resolve().parent.parent / "data"
 
 CONNECTION = dict(
-    host="localhost",
+    host=os.environ.get("DB_HOST", "localhost"),
     port=5432,
     dbname="transactions",
     user="nicole",

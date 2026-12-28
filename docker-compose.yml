@@ -37,6 +37,31 @@ services:
     volumes:
       - redpanda-data:/var/lib/redpanda/data
 
+  airflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow
+    container_name: transaction-platform-airflow
+    command: standalone
+    environment:
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+    ports:
+      - "8080:8080"
+    volumes:
+      - ./dags:/opt/airflow/dags
+      - ./src:/opt/airflow/project/src
+      - ./models:/opt/airflow/project/models
+      - ./macros:/opt/airflow/project/macros
+      - ./data:/opt/airflow/project/data
+      - ./dbt_project.yml:/opt/airflow/project/dbt_project.yml
+      - ./profiles.yml:/opt/airflow/project/profiles.yml
+      - airflow-data:/opt/airflow/data
+    depends_on:
+      - postgres
+      - redpanda
+
+
 volumes:
   pgdata:
   redpanda-data:
+  airflow-data:
