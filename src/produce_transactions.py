@@ -35,18 +35,19 @@ def on_delivery(err, msg):
 
 def make_event(i):
     merchant_id, merchant_name, category = random.choice(MERCHANTS)
+    amount = round(random.uniform(10, 900), 2)
+    decline_prob = 0.05 + (amount / 900) * 0.45
+    status = "declined" if random.random() < decline_prob else "approved"
     return {
         "transaction_id": f"TXS{int(time.time())}{i:03d}",
         "customer_id": random.randint(1, 30),
         "merchant_id": merchant_id,
         "merchant_name": merchant_name,
         "category": category,
-        "amount": round(random.uniform(10, 900), 2),
+        "amount": amount,
         "currency": "ILS",
         "transaction_ts": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "status": random.choices(
-            ["approved", "declined"], weights=[0.92, 0.08]
-        )[0],
+        "status": status,
     }
 
 

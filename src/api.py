@@ -69,3 +69,44 @@ async def customer_summary(customer_id: int):
     if not rows:
         raise HTTPException(status_code=404, detail="Customer not found")
     return rows[0]
+
+import json
+
+import numpy as np
+from pydantic import BaseModel
+from xgboost import XGBClassifier
+
+with open("models_ml/feature_columns.json") as f:
+    FEATURE_COLUMNS = json.load(f)
+
+_model = XGBClassifier()
+_model.load_model("models_ml/decline_model.json")
+
+
+class ScoreRequest(BaseModel):
+    amount: float
+    txn_hour: int
+    day_of_week: int
+    is_weekend: bool
+    customer_txn_count: int
+    customer_avg_amount: float
+    category: str
+    segment: str
+
+
+@app.post("/score")
+async def score(req: ScoreRequest):
+    row = {col: 0.0 for col in FEATURE_COLUMNS}
+    row.update({
+        "amount": req.amount,
+        "txn_hour": req.txn_hour,
+        "day_of_week": req.day_of_week,
+        "is_weekend": float(req.is_weekend),
+        "customer_txn_count": req.customer_txn_count,
+        "customer_avg_amount": req.customer_avg_amount,
+        f"category_{req.category}": 1.0,
+        f"segment_{req.segment}": 1.0,
+    })
+    X = np.array([[row[col] for col in FEATURE_COLUMNS]])
+    proba = float(_model.predict_proba(X)[0, 1])
+    return {"decline_risk": round(proba, 4)}
