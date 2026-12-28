@@ -1,72 +1,98 @@
 # Transaction Data Platform
 
 An end-to-end Data Engineering project that ingests synthetic credit-card
-transaction data, cleans and models it with dbt, and serves a star schema
-for analytics. Built to practice the core skills of a Data Engineer:
-ingestion, data modeling, data quality, and testing.
+transaction data from batch files and a Kafka stream, cleans and models it
+with dbt, orchestrates the pipeline with Airflow, and serves a star schema
+for BI analytics in Metabase. Built to practice the core skills of a Data
+Engineer: ingestion, data modeling, data quality, orchestration, and testing.
 
 > All data in this project is synthetic and generated for learning purposes.
 
 ## Architecture
 
 ```
-CSV files ──► Python loader ──► bronze (raw, as-is)
-                                    │
-                                    ▼
-                              silver (dbt staging)
-                              ├─ stg_transactions (cleaned, deduplicated)
-                              ├─ stg_transactions_quarantine (rejected rows + reason)
-                              └─ stg_customers (all customer versions)
-                                    │
-                                    ▼
-                              gold (dbt marts, star schema)
-                              ├─ fact_transactions
-                              ├─ dim_customer (SCD Type 2)
-                              ├─ dim_merchant
-                              └─ dim_date
+CSV files ──► Python loader ──┐
+                              ├──► bronze (raw, as-is, with lineage)
+Kafka topic ──► consumer ─────┘        │
+                                       ▼
+                                 silver (dbt staging)
+                                 ├─ stg_transactions (cleaned, deduplicated)
+                                 ├─ stg_transactions_quarantine (rejected rows + reason)
+                                 └─ stg_customers (all customer versions)
+                                       │
+                                       ▼
+                                 gold (dbt marts, star schema)
+                                 ├─ fact_transactions
+                                 ├─ dim_customer (SCD Type 2)
+                                 ├─ dim_merchant
+                                 └─ dim_date
+                                       │
+                                       ▼
+                                 Metabase dashboard
+
+Airflow DAG `transaction_pipeline` (daily):
+load_bronze ──► consume_stream ──► dbt_build
 ```
+
+## Dashboard
+
+![Transactions Overview dashboard](docs/dashboard.png)
+
+Revenue by customer segment and merchant category, daily revenue trend,
+and decline rate — all querying the gold layer.
 
 ## Key design decisions
 
 - **Medallion architecture** (bronze / silver / gold). Bronze stores data
   exactly as it arrived, including broken rows. Nothing is fixed or
   rejected during ingestion.
+- **Batch and streaming land in the same bronze table**, distinguished by
+  `source_file` (`transactions_2026-12-01.csv` vs `kafka:transactions`),
+  so downstream dbt models need no changes when a new source is added.
 - **Idempotent loading.** Re-running the loader for the same file replaces
   that file's rows instead of duplicating them, so a failed run can be
   safely retried.
-- **Lineage.** Every raw row records its source file and load timestamp.
+- **At-least-once streaming.** The Kafka consumer commits offsets manually
+  after writing to PostgreSQL. A crash can redeliver an event; silver
+  deduplication by `transaction_id` absorbs the duplicate.
+- **Lineage.** Every raw row records its source and load timestamp.
 - **Quarantine, not silent drops.** Invalid rows (missing customer,
   non-numeric or negative amount, unparseable timestamp, duplicate
   transaction ID) are routed to a quarantine table with a reason.
   Clean rows + quarantined rows always reconcile to the raw count.
-- **Deduplication by business key.** Transactions are deduplicated by
-  `transaction_id` using `ROW_NUMBER()`, keeping the latest load.
 - **SCD Type 2 customer dimension.** When a customer changes segment or
   city, history is preserved with `valid_from` / `valid_to` / `is_current`.
   The fact table joins each transaction to the customer version that was
   valid at transaction time (point-in-time join).
 - **Data tests.** dbt tests cover uniqueness, not-null, accepted values,
   and referential integrity between the fact and its dimensions.
+- **Orchestration.** A daily Airflow DAG runs the batch load, the stream
+  consumer, and `dbt build` in dependency order, with per-task logs and
+  run history in the Airflow UI.
 
 ## Tech stack
 
-- Python 3.12 (ingestion)
+- Python 3.12 (ingestion, Kafka producer/consumer)
 - PostgreSQL 16 (Docker)
 - dbt Core 1.12 with dbt-postgres
+- Redpanda (Kafka-compatible streaming)
+- Apache Airflow (standalone, custom Docker image with dbt)
+- Metabase (BI dashboard)
 - Docker Compose
 
 ## How to run
 
-1. Start the database:
+1. Start all services:
 
    ```bash
-   docker compose up -d
+   docker compose up -d --build
    ```
 
-2. Create the bronze tables:
+2. Create the bronze tables and the Kafka topic:
 
    ```bash
    psql -h localhost -U nicole -d transactions -f sql/01_bronze.sql
+   docker exec transaction-platform-redpanda rpk topic create transactions
    ```
 
 3. Install Python dependencies and load the sample data:
@@ -77,15 +103,27 @@ CSV files ──► Python loader ──► bronze (raw, as-is)
    .venv/Scripts/python.exe src/load_bronze.py
    ```
 
-4. Build and test the dbt models:
+4. Produce and consume a batch of streaming events:
+
+   ```bash
+   .venv/Scripts/python.exe src/produce_transactions.py
+   .venv/Scripts/python.exe src/consume_transactions.py
+   ```
+
+5. Build and test the dbt models:
 
    ```bash
    .venv/Scripts/dbt.exe build --profiles-dir .
    ```
 
+6. Open the UIs:
+   - Airflow: http://localhost:8080 (trigger the `transaction_pipeline` DAG)
+   - Metabase: http://localhost:3000 (connect to PostgreSQL host `postgres`,
+     database `transactions`)
+
 ## Sample result
 
-Revenue by customer segment, from the gold layer:
+Revenue by customer segment, from the gold layer (batch data):
 
 | segment  | transactions | total_amount |
 |----------|-------------:|-------------:|
@@ -93,10 +131,13 @@ Revenue by customer segment, from the gold layer:
 | gold     |          106 |    50,925.62 |
 | platinum |           62 |    30,311.58 |
 
+After streaming ingestion the fact table holds 350 transactions
+(300 batch + 50 streamed), with a 22% decline rate on the synthetic data.
+
 ## Roadmap
 
 - [x] Stage 1 — Batch ingestion, medallion layers, star schema, data tests
-- [ ] Stage 2 — Streaming ingestion (Kafka/Redpanda), Airflow orchestration,
-      monitoring and data freshness checks
-- [ ] Stage 3 — BI dashboard (Metabase), async API (FastAPI),
-      ML feature table and fraud model
+- [x] Stage 2 — Streaming ingestion (Kafka/Redpanda), Airflow orchestration
+- [x] Stage 3a — BI dashboard (Metabase)
+- [ ] Stage 3b — Async API (FastAPI), ML feature table and fraud model
+- [ ] Monitoring: freshness and volume checks, runbook
